@@ -3,532 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hub de Marketing - Rede Damas Educacional</title>
-    <meta name="description" content="Repositório de materiais de marketing da Rede Damas Educacional">
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700;900&display=swap');
-        
-        :root {
-            --primary: #0A2463;
-            --secondary: #3E92CC;
-            --accent: #1E6F9F;
-            --light: #F8F9FA;
-            --dark: #0D1821;
-            --success: #2B9348;
-            --gradient-1: linear-gradient(135deg, #0A2463 0%, #3E92CC 100%);
-            --gradient-2: linear-gradient(135deg, #1E6F9F 0%, #2B9348 100%);
-            --shadow-sm: 0 2px 8px rgba(10, 36, 99, 0.08);
-            --shadow-md: 0 8px 24px rgba(10, 36, 99, 0.12);
-            --shadow-lg: 0 16px 48px rgba(10, 36, 99, 0.18);
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Poppins', sans-serif;
-            line-height: 1.6;
-            color: var(--dark);
-            background: var(--light);
-            overflow-x: hidden;
-        }
-
-        /* Header & Navigation */
-        header {
-            background: white;
-            box-shadow: var(--shadow-sm);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            animation: slideDown 0.6s ease-out;
-        }
-
-        @keyframes slideDown {
-            from {
-                transform: translateY(-100%);
-                opacity: 0;
-            }
-            to {
-                transform: translateY(0);
-                opacity: 1;
-            }
-        }
-
-        nav {
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 1.5rem 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 1rem;
-        }
-
-        .logo-area {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-        }
-
-        .logo {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.8rem;
-            font-weight: 900;
-            background: var(--gradient-1);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            letter-spacing: -0.5px;
-        }
-
-        .menu-toggle {
-            display: none;
-            background: none;
-            border: none;
-            font-size: 1.8rem;
-            cursor: pointer;
-            color: var(--primary);
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 2.5rem;
-            list-style: none;
-            align-items: center;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: var(--dark);
-            font-weight: 500;
-            font-size: 0.95rem;
-            position: relative;
-            transition: color 0.3s ease;
-        }
-
-        .nav-links a::after {
-            content: '';
-            position: absolute;
-            bottom: -5px;
-            left: 0;
-            width: 0;
-            height: 2px;
-            background: var(--gradient-1);
-            transition: width 0.3s ease;
-        }
-
-        .nav-links a:hover {
-            color: var(--secondary);
-        }
-
-        .nav-links a:hover::after {
-            width: 100%;
-        }
-
-        .dropdown {
-            position: relative;
-        }
-
-        .dropdown-content {
-            display: none;
-            position: absolute;
-            top: 100%;
-            left: 0;
-            background: white;
-            min-width: 220px;
-            box-shadow: var(--shadow-md);
-            border-radius: 12px;
-            margin-top: 1rem;
-            padding: 0.5rem 0;
-            animation: fadeInUp 0.3s ease;
-        }
-
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(10px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .dropdown:hover .dropdown-content {
-            display: block;
-        }
-
-        .dropdown-content a {
-            display: block;
-            padding: 0.75rem 1.5rem;
-            color: var(--dark);
-            text-decoration: none;
-            transition: all 0.3s ease;
-            border-radius: 8px;
-            margin: 0 0.5rem;
-        }
-
-        .dropdown-content a:hover {
-            background: var(--light);
-            color: var(--secondary);
-            transform: translateX(5px);
-        }
-
-        /* Hero Section */
-        .hero {
-            background: var(--gradient-1);
-            color: white;
-            padding: 5rem 2rem;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .hero::before {
-            content: '';
-            position: absolute;
-            top: -50%;
-            right: -10%;
-            width: 600px;
-            height: 600px;
-            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
-            border-radius: 50%;
-            animation: float 20s infinite ease-in-out;
-        }
-
-        @keyframes float {
-            0%, 100% { transform: translate(0, 0) rotate(0deg); }
-            25% { transform: translate(-20px, -20px) rotate(90deg); }
-            50% { transform: translate(-40px, 20px) rotate(180deg); }
-            75% { transform: translate(-20px, 40px) rotate(270deg); }
-        }
-
-        .hero-content {
-            max-width: 1400px;
-            margin: 0 auto;
-            position: relative;
-            z-index: 1;
-            animation: fadeIn 1s ease-out;
-        }
-
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(30px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .hero h1 {
-            font-family: 'Playfair Display', serif;
-            font-size: 3.5rem;
-            font-weight: 900;
-            margin-bottom: 1rem;
-            line-height: 1.2;
-            letter-spacing: -1px;
-        }
-
-        .hero p {
-            font-size: 1.2rem;
-            max-width: 800px;
-            opacity: 0.95;
-            line-height: 1.8;
-            font-weight: 300;
-        }
-
-        /* Main Content */
-        .container {
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 4rem 2rem;
-        }
-
-        .section-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 2.5rem;
-            font-weight: 700;
-            margin-bottom: 3rem;
-            text-align: center;
-            color: var(--primary);
-            position: relative;
-            animation: slideUp 0.8s ease-out;
-        }
-
-        @keyframes slideUp {
-            from {
-                opacity: 0;
-                transform: translateY(20px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .section-title::after {
-            content: '';
-            display: block;
-            width: 80px;
-            height: 4px;
-            background: var(--gradient-2);
-            margin: 1rem auto 0;
-            border-radius: 2px;
-        }
-
-        /* Cards Grid */
-        .cards-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin-top: 3rem;
-        }
-
-        .card {
-            background: white;
-            border-radius: 20px;
-            padding: 2.5rem;
-            box-shadow: var(--shadow-sm);
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            position: relative;
-            overflow: hidden;
-            animation: cardFadeIn 0.6s ease-out backwards;
-        }
-
-        @keyframes cardFadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(40px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .card:nth-child(1) { animation-delay: 0.1s; }
-        .card:nth-child(2) { animation-delay: 0.2s; }
-        .card:nth-child(3) { animation-delay: 0.3s; }
-        .card:nth-child(4) { animation-delay: 0.4s; }
-
-        .card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 4px;
-            background: var(--gradient-1);
-            transform: scaleX(0);
-            transform-origin: left;
-            transition: transform 0.4s ease;
-        }
-
-        .card:hover::before {
-            transform: scaleX(1);
-        }
-
-        .card:hover {
-            transform: translateY(-12px);
-            box-shadow: var(--shadow-lg);
-        }
-
-        .card-icon {
-            width: 70px;
-            height: 70px;
-            background: var(--gradient-1);
-            border-radius: 16px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 2rem;
-            margin-bottom: 1.5rem;
-            transition: transform 0.4s ease;
-        }
-
-        .card:hover .card-icon {
-            transform: scale(1.1) rotate(5deg);
-        }
-
-        .card h3 {
-            font-size: 1.5rem;
-            margin-bottom: 1rem;
-            color: var(--primary);
-            font-weight: 700;
-        }
-
-        .card p {
-            color: #666;
-            line-height: 1.7;
-            margin-bottom: 1.5rem;
-        }
-
-        .card-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            color: var(--secondary);
-            text-decoration: none;
-            font-weight: 600;
-            transition: gap 0.3s ease;
-        }
-
-        .card-link:hover {
-            gap: 1rem;
-        }
-
-        .card-link::after {
-            content: '→';
-            font-size: 1.2rem;
-            transition: transform 0.3s ease;
-        }
-
-        .card-link:hover::after {
-            transform: translateX(5px);
-        }
-
-        /* Feature Cards - Asymmetric Layout */
-        .feature-cards {
-            display: grid;
-            grid-template-columns: repeat(12, 1fr);
-            gap: 2rem;
-            margin-top: 3rem;
-        }
-
-        .feature-card {
-            background: white;
-            border-radius: 24px;
-            padding: 3rem;
-            box-shadow: var(--shadow-md);
-            transition: all 0.5s ease;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .feature-card::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            right: 0;
-            width: 150px;
-            height: 150px;
-            background: radial-gradient(circle, rgba(62, 146, 204, 0.1) 0%, transparent 70%);
-            border-radius: 50%;
-            transform: translate(30%, 30%);
-        }
-
-        .feature-card-large {
-            grid-column: span 8;
-        }
-
-        .feature-card-small {
-            grid-column: span 4;
-        }
-
-        .feature-card:hover {
-            transform: scale(1.02);
-            box-shadow: var(--shadow-lg);
-        }
-
-        /* Footer */
-        footer {
-            background: var(--dark);
-            color: white;
-            padding: 3rem 2rem 2rem;
-            margin-top: 5rem;
-        }
-
-        .footer-content {
-            max-width: 1400px;
-            margin: 0 auto;
-            text-align: center;
-        }
-
-        .footer-content p {
-            opacity: 0.8;
-            font-size: 0.95rem;
-        }
-
-        .footer-content a {
-            color: var(--secondary);
-            text-decoration: none;
-            transition: opacity 0.3s ease;
-        }
-
-        .footer-content a:hover {
-            opacity: 0.8;
-        }
-
-        /* Responsive */
-        @media (max-width: 968px) {
-            .menu-toggle {
-                display: block;
-            }
-
-            .nav-links {
-                display: none;
-                flex-direction: column;
-                width: 100%;
-                gap: 1rem;
-                padding-top: 1rem;
-            }
-
-            .nav-links.active {
-                display: flex;
-            }
-
-            .dropdown-content {
-                position: static;
-                box-shadow: none;
-                background: var(--light);
-                margin-top: 0.5rem;
-            }
-
-            .hero h1 {
-                font-size: 2.5rem;
-            }
-
-            .hero p {
-                font-size: 1.05rem;
-            }
-
-            .cards-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .feature-cards {
-                grid-template-columns: 1fr;
-            }
-
-            .feature-card-large,
-            .feature-card-small {
-                grid-column: span 1;
-            }
-        }
-
-        @media (max-width: 640px) {
-            .hero {
-                padding: 3rem 1.5rem;
-            }
-
-            .hero h1 {
-                font-size: 2rem;
-            }
-
-            .container {
-                padding: 2rem 1.5rem;
-            }
-
-            .section-title {
-                font-size: 2rem;
-            }
-        }
-    </style>
+    <title>Início - Hub de Marketing | Rede Damas Educacional</title>
+    <meta name="description" content="Hub de Marketing da Rede Damas Educacional">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
@@ -538,106 +15,93 @@
             </div>
             <button class="menu-toggle" onclick="toggleMenu()" aria-label="Menu">☰</button>
             <ul class="nav-links" id="navLinks">
-                <li><a href="#inicio">Início</a></li>
-                <li><a href="#campanha">Campanha 2027</a></li>
+                <li><a href="index.html" class="active">Início</a></li>
+                <li><a href="campanha-2027.html">Campanha 2027</a></li>
                 <li class="dropdown">
-                    <a href="#materiais">Materiais ▾</a>
+                    <a href="materiais.html">Materiais ▾</a>
                     <div class="dropdown-content">
-                        <a href="#midia-online">📱 Mídia Online</a>
-                        <a href="#relacionamento">🤝 Relacionamento</a>
-                        <a href="#midia-offline">📄 Mídia Offline e PDV</a>
-                        <a href="#video-audio">🎬 Vídeo e Áudio</a>
+                        <a href="midia-online.html">📱 Mídia Online</a>
+                        <a href="relacionamento.html">🤝 Relacionamento</a>
+                        <a href="midia-offline-pdv.html">📄 Mídia Offline e PDV</a>
+                        <a href="video-audio.html">🎬 Vídeo e Áudio</a>
                     </div>
                 </li>
-                <li><a href="#unidades">Unidades</a></li>
-                <li><a href="#duvidas">Dúvidas Frequentes</a></li>
+                <li><a href="unidades.html">Unidades</a></li>
+                <li><a href="duvidas-frequentes.html">Dúvidas Frequentes</a></li>
             </ul>
         </nav>
     </header>
 
-    <section class="hero" id="inicio">
+    <section class="hero">
         <div class="hero-content">
             <h1>Hub de Marketing</h1>
-            <p>Ambiente corporativo desenvolvido para centralizar e organizar os materiais de campanha da Rede Damas Educacional. Acesse facilmente os KVs atualizados e mantenha todas as comunicações alinhadas à identidade institucional em todas as unidades do país.</p>
+            <p>Ambiente corporativo desenvolvido para centralizar e organizar os materiais de campanha da Rede Damas Educacional. Acesse facilmente os KVs atualizados e mantenha todas as comunicações alinhadas à identidade institucional.</p>
         </div>
     </section>
 
     <main class="container">
         <h2 class="section-title">Categorias de Materiais</h2>
         
-        <div class="cards-grid">
+        <div class="grid-4">
             <div class="card">
                 <div class="card-icon">📱</div>
                 <h3>Mídia Online</h3>
-                <p>Materiais digitais para redes sociais, sites e campanhas online. Banners, posts, stories e conteúdos otimizados para o ambiente digital.</p>
-                <a href="#midia-online" class="card-link">Acessar materiais</a>
+                <p>Materiais digitais para redes sociais, sites e campanhas online.</p>
+                <a href="midia-online.html" class="link-arrow">Acessar materiais →</a>
             </div>
 
             <div class="card">
                 <div class="card-icon">🤝</div>
                 <h3>Relacionamento</h3>
-                <p>Conteúdos focados em comunicação com pais, alunos e comunidade. E-mail marketing, newsletters e materiais institucionais.</p>
-                <a href="#relacionamento" class="card-link">Acessar materiais</a>
+                <p>Conteúdos para comunicação com pais, alunos e comunidade.</p>
+                <a href="relacionamento.html" class="link-arrow">Acessar materiais →</a>
             </div>
 
             <div class="card">
                 <div class="card-icon">📄</div>
                 <h3>Mídia Offline e PDV</h3>
-                <p>Materiais impressos e PDV. Folders, cartazes, banners físicos, materiais de ponto de venda e comunicação offline.</p>
-                <a href="#midia-offline" class="card-link">Acessar materiais</a>
+                <p>Materiais impressos, folders e comunicação em pontos de venda.</p>
+                <a href="midia-offline-pdv.html" class="link-arrow">Acessar materiais →</a>
             </div>
 
             <div class="card">
                 <div class="card-icon">🎬</div>
                 <h3>Vídeo e Áudio</h3>
-                <p>Conteúdos audiovisuais para TV, rádio e mídias digitais. Spots, vinhetas, vídeos institucionais e materiais multimídia.</p>
-                <a href="#video-audio" class="card-link">Acessar materiais</a>
+                <p>Conteúdos audiovisuais para TV, rádio e mídias digitais.</p>
+                <a href="video-audio.html" class="link-arrow">Acessar materiais →</a>
             </div>
         </div>
 
-        <div style="margin-top: 5rem;">
+        <div style="margin-top: 4rem;">
             <h2 class="section-title">Sobre o Hub</h2>
             
-            <div class="feature-cards">
-                <div class="feature-card feature-card-large">
-                    <h3 style="font-size: 1.8rem; margin-bottom: 1.5rem; color: var(--primary);">
+            <div class="grid-2">
+                <div class="glass-card">
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--primary);">
                         Centralização e Organização
                     </h3>
-                    <p style="font-size: 1.1rem; line-height: 1.8; color: #666;">
+                    <p style="color: var(--text-gray); line-height: 1.7;">
                         Este espaço foi criado para centralizar os materiais oficiais, garantindo fácil acesso, 
                         padronização da comunicação e agilidade no uso dos conteúdos por todas as unidades 
                         dos seis estados do país.
                     </p>
                 </div>
 
-                <div class="feature-card feature-card-small">
+                <div class="glass-card">
                     <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--primary);">
-                        Acesso Rápido
-                    </h3>
-                    <p style="color: #666; line-height: 1.7;">
-                        Localize rapidamente os KVs atualizados de forma intuitiva e organizada.
-                    </p>
-                </div>
-
-                <div class="feature-card feature-card-small">
-                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--primary);">
-                        Identidade Visual
-                    </h3>
-                    <p style="color: #666; line-height: 1.7;">
-                        Assegure que todas as ações estejam alinhadas à identidade institucional.
-                    </p>
-                </div>
-
-                <div class="feature-card feature-card-large">
-                    <h3 style="font-size: 1.8rem; margin-bottom: 1.5rem; color: var(--primary);">
                         Para Toda a Rede
                     </h3>
-                    <p style="font-size: 1.1rem; line-height: 1.8; color: #666;">
+                    <p style="color: var(--text-gray); line-height: 1.7;">
                         Educadores e colaboradores de todas as unidades podem acessar materiais 
                         padronizados, garantindo consistência na comunicação da Rede Damas Educacional.
                     </p>
                 </div>
             </div>
+        </div>
+
+        <div class="info-box" style="margin-top: 3rem;">
+            <h3>💡 Como Usar o Hub</h3>
+            <p>Navegue pelas categorias acima para encontrar os materiais de marketing necessários. Todos os arquivos estão organizados por tipo de mídia e prontos para download. Em caso de dúvidas, consulte a seção de Dúvidas Frequentes.</p>
         </div>
     </main>
 
@@ -649,43 +113,16 @@
 
     <script>
         function toggleMenu() {
-            const navLinks = document.getElementById('navLinks');
-            navLinks.classList.toggle('active');
+            document.getElementById('navLinks').classList.toggle('active');
         }
 
-        // Smooth scroll
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                    // Close mobile menu
-                    document.getElementById('navLinks').classList.remove('active');
-                }
-            });
-        });
-
-        // Add scroll animation observer
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.style.opacity = '1';
-                    entry.target.style.transform = 'translateY(0)';
-                }
-            });
-        }, observerOptions);
-
-        document.querySelectorAll('.card, .feature-card').forEach(el => {
-            observer.observe(el);
+        // Close menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const nav = document.getElementById('navLinks');
+            const toggle = document.querySelector('.menu-toggle');
+            if (!nav.contains(event.target) && !toggle.contains(event.target)) {
+                nav.classList.remove('active');
+            }
         });
     </script>
 </body>

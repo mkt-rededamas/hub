@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dúvidas Frequentes - Hub de Marketing | Rede Damas</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .faq-item {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            margin-bottom: 1rem;
+            overflow: hidden;
+        }
+        
+        .faq-question {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--text-dark);
+            transition: background 0.3s ease;
+        }
+        
+        .faq-question:hover {
+            background: var(--bg-light);
+        }
+        
+        .faq-icon {
+            font-size: 1.25rem;
+            transition: transform 0.3s ease;
+            color: var(--primary);
+        }
+        
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            padding: 0 1.5rem;
+        }
+        
+        .faq-answer.active {
+            max-height: 500px;
+            padding: 0 1.5rem 1.5rem;
+        }
+        
+        .faq-answer p {
+            color: var(--text-gray);
+            line-height: 1.7;
+        }
+        
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo-area">
+                <div class="logo">Hub de Marketing</div>
+            </div>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="campanha-2027.html">Campanha 2027</a></li>
+                <li class="dropdown">
+                    <a href="materiais.html">Materiais ▾</a>
+                    <div class="dropdown-content">
+                        <a href="midia-online.html">📱 Mídia Online</a>
+                        <a href="relacionamento.html">🤝 Relacionamento</a>
+                        <a href="midia-offline-pdv.html">📄 Mídia Offline e PDV</a>
+                        <a href="video-audio.html">🎬 Vídeo e Áudio</a>
+                    </div>
+                </li>
+                <li><a href="unidades.html">Unidades</a></li>
+                <li><a href="duvidas-frequentes.html" class="active">Dúvidas Frequentes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Dúvidas Frequentes</h1>
+            <p>Tire suas dúvidas sobre o uso dos materiais de marketing.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="breadcrumb">
+            <a href="index.html">Início</a> / Dúvidas Frequentes
+        </div>
+
+        <h2 class="section-title">Perguntas Mais Comuns</h2>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                <span>Como faço para baixar os materiais?</span>
+                <span class="faq-icon">▼</span>
+            </div>
+            <div class="faq-answer">
+                <p>Para baixar os materiais, navegue até a categoria desejada (Mídia Online, Relacionamento, etc.) e clique no botão "Download" ao lado do arquivo que você precisa. Os arquivos serão baixados diretamente para seu computador.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                <span>Posso modificar os materiais baixados?</span>
+                <span class="faq-icon">▼</span>
+            </div>
+            <div class="faq-answer">
+                <p>Alguns materiais podem ser personalizados com informações específicas da sua unidade, como endereço e telefone. No entanto, elementos como logo, cores institucionais e mensagens principais não devem ser alterados. Em caso de dúvida, consulte o departamento de marketing.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                <span>Com que frequência os materiais são atualizados?</span>
+                <span class="faq-icon">▼</span>
+            </div>
+            <div class="faq-answer">
+                <p>Os materiais são atualizados conforme as campanhas e necessidades institucionais. Recomendamos verificar o hub regularmente para ter acesso às versões mais recentes. Quando houver atualizações importantes, um comunicado será enviado por e-mail.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                <span>Preciso de autorização para usar os materiais?</span>
+                <span class="faq-icon">▼</span>
+            </div>
+            <div class="faq-answer">
+                <p>Os materiais disponíveis no hub estão pré-aprovados para uso pelas unidades da Rede Damas. Não é necessária autorização adicional para utilizá-los conforme as diretrizes estabelecidas. Para usos especiais ou adaptações, entre em contato com o marketing central.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                <span>Qual formato devo usar para redes sociais?</span>
+                <span class="faq-icon">▼</span>
+            </div>
+            <div class="faq-answer">
+                <p>Na seção de Mídia Online, você encontrará materiais específicos para cada rede social (Facebook, Instagram, LinkedIn), já nas dimensões corretas. Utilize sempre o formato recomendado para cada plataforma para garantir a melhor qualidade de exibição.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                <span>Como solicito um material personalizado?</span>
+                <span class="faq-icon">▼</span>
+            </div>
+            <div class="faq-answer">
+                <p>Para materiais personalizados ou adaptações específicas, entre em contato com o departamento de marketing através do e-mail marketing@rededamas.com.br ou pelo telefone (81) 3000-0000. Informe suas necessidades e prazo desejado.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                <span>Os materiais podem ser compartilhados com parceiros externos?</span>
+                <span class="faq-icon">▼</span>
+            </div>
+            <div class="faq-answer">
+                <p>Os materiais são de uso exclusivo interno da Rede Damas Educacional. Para compartilhamento com parceiros, fornecedores ou agências, é necessária autorização prévia do departamento de marketing. Entre em contato para solicitar permissão.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                <span>O que fazer se encontrar um erro em algum material?</span>
+                <span class="faq-icon">▼</span>
+            </div>
+            <div class="faq-answer">
+                <p>Se você identificar algum erro ou inconsistência em qualquer material, por favor, reporte imediatamente ao marketing central através do e-mail marketing@rededamas.com.br. Sua contribuição é importante para mantermos a qualidade dos materiais.</p>
+            </div>
+        </div>
+
+        <div class="info-box" style="margin-top: 3rem;">
+            <h3>❓ Ainda tem dúvidas?</h3>
+            <p><strong>Entre em contato:</strong><br>
+            E-mail: marketing@rededamas.com.br<br>
+            Telefone: (81) 3000-0000<br>
+            WhatsApp: (81) 9 9000-0000</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>Copyright ©2021-2026 <a href="https://rededamas.com.br" target="_blank">Rede Damas Educacional</a>. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+
+        function toggleFaq(element) {
+            const faqItem = element.parentElement;
+            const answer = element.nextElementSibling;
+            
+            // Close all other FAQs
+            document.querySelectorAll('.faq-item').forEach(item => {
+                if (item !== faqItem) {
+                    item.classList.remove('active');
+                    item.querySelector('.faq-answer').classList.remove('active');
+                }
+            });
+            
+            // Toggle current FAQ
+            faqItem.classList.toggle('active');
+            answer.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

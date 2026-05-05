@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materiais - Hub de Marketing | Rede Damas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo-area">
+                <div class="logo">Hub de Marketing</div>
+            </div>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="campanha-2027.html">Campanha 2027</a></li>
+                <li class="dropdown">
+                    <a href="materiais.html" class="active">Materiais ▾</a>
+                    <div class="dropdown-content">
+                        <a href="midia-online.html">📱 Mídia Online</a>
+                        <a href="relacionamento.html">🤝 Relacionamento</a>
+                        <a href="midia-offline-pdv.html">📄 Mídia Offline e PDV</a>
+                        <a href="video-audio.html">🎬 Vídeo e Áudio</a>
+                    </div>
+                </li>
+                <li><a href="unidades.html">Unidades</a></li>
+                <li><a href="duvidas-frequentes.html">Dúvidas Frequentes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Materiais de Marketing</h1>
+            <p>Repositório completo de todos os materiais de comunicação e marketing da Rede Damas Educacional.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="breadcrumb">
+            <a href="index.html">Início</a> / Materiais
+        </div>
+
+        <h2 class="section-title">Categorias de Materiais</h2>
+        
+        <div class="grid-2">
+            <a href="midia-online.html" class="glass-card" style="text-decoration: none;">
+                <div class="card-icon" style="margin-bottom: 1.5rem;">📱</div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--primary);">Mídia Online</h3>
+                <p style="color: var(--text-gray); line-height: 1.7; margin-bottom: 1.5rem;">
+                    Materiais digitais para redes sociais, sites e campanhas online. Banners, posts, 
+                    stories e conteúdos otimizados para o ambiente digital.
+                </p>
+                <span class="link-arrow">Acessar categoria →</span>
+            </a>
+
+            <a href="relacionamento.html" class="glass-card" style="text-decoration: none;">
+                <div class="card-icon" style="margin-bottom: 1.5rem;">🤝</div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--primary);">Relacionamento</h3>
+                <p style="color: var(--text-gray); line-height: 1.7; margin-bottom: 1.5rem;">
+                    Conteúdos focados em comunicação com pais, alunos e comunidade. E-mail marketing, 
+                    newsletters e materiais institucionais.
+                </p>
+                <span class="link-arrow">Acessar categoria →</span>
+            </a>
+
+            <a href="midia-offline-pdv.html" class="glass-card" style="text-decoration: none;">
+                <div class="card-icon" style="margin-bottom: 1.5rem;">📄</div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--primary);">Mídia Offline e PDV</h3>
+                <p style="color: var(--text-gray); line-height: 1.7; margin-bottom: 1.5rem;">
+                    Materiais impressos e PDV. Folders, cartazes, banners físicos, materiais de ponto 
+                    de venda e comunicação offline.
+                </p>
+                <span class="link-arrow">Acessar categoria →</span>
+            </a>
+
+            <a href="video-audio.html" class="glass-card" style="text-decoration: none;">
+                <div class="card-icon" style="margin-bottom: 1.5rem;">🎬</div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--primary);">Vídeo e Áudio</h3>
+                <p style="color: var(--text-gray); line-height: 1.7; margin-bottom: 1.5rem;">
+                    Conteúdos audiovisuais para TV, rádio e mídias digitais. Spots, vinhetas, 
+                    vídeos institucionais e materiais multimídia.
+                </p>
+                <span class="link-arrow">Acessar categoria →</span>
+            </a>
+        </div>
+
+        <div class="info-box" style="margin-top: 3rem;">
+            <h3>📌 Informação Importante</h3>
+            <p>Todos os materiais disponibilizados neste hub são de uso exclusivo das unidades da Rede Damas Educacional. É proibida a reprodução, distribuição ou modificação sem autorização prévia do departamento de marketing.</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>Copyright ©2021-2026 <a href="https://rededamas.com.br" target="_blank">Rede Damas Educacional</a>. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

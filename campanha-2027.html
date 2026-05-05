@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campanha 2027 - Hub de Marketing | Rede Damas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo-area">
+                <div class="logo">Hub de Marketing</div>
+            </div>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="campanha-2027.html" class="active">Campanha 2027</a></li>
+                <li class="dropdown">
+                    <a href="materiais.html">Materiais ▾</a>
+                    <div class="dropdown-content">
+                        <a href="midia-online.html">📱 Mídia Online</a>
+                        <a href="relacionamento.html">🤝 Relacionamento</a>
+                        <a href="midia-offline-pdv.html">📄 Mídia Offline e PDV</a>
+                        <a href="video-audio.html">🎬 Vídeo e Áudio</a>
+                    </div>
+                </li>
+                <li><a href="unidades.html">Unidades</a></li>
+                <li><a href="duvidas-frequentes.html">Dúvidas Frequentes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Campanha 2027</h1>
+            <p>Materiais e diretrizes da campanha institucional para o ano de 2027.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="breadcrumb">
+            <a href="index.html">Início</a> / Campanha 2027
+        </div>
+
+        <div class="info-box">
+            <h3>📋 Sobre a Campanha 2027</h3>
+            <p>Aqui você encontrará todos os materiais relacionados à campanha institucional de 2027 da Rede Damas Educacional. Os materiais estão organizados por categoria e prontos para uso.</p>
+        </div>
+
+        <h2 class="section-title">Materiais da Campanha</h2>
+
+        <div class="grid-3">
+            <div class="card">
+                <div class="card-icon">📊</div>
+                <h3>Manual da Marca</h3>
+                <p>Diretrizes de identidade visual e aplicação da marca na campanha 2027.</p>
+                <a href="#" class="btn">Download</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🎨</div>
+                <h3>Assets Visuais</h3>
+                <p>Logos, ícones e elementos gráficos da campanha.</p>
+                <a href="#" class="btn">Download</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">📝</div>
+                <h3>Copy e Mensagens</h3>
+                <p>Textos aprovados e mensagens-chave da campanha.</p>
+                <a href="#" class="btn">Download</a>
+            </div>
+        </div>
+
+        <div style="margin-top: 3rem;">
+            <h2 class="section-title">Categorias de Materiais</h2>
+            <div class="grid-2">
+                <a href="midia-online.html" class="card" style="text-decoration: none;">
+                    <div class="card-icon">📱</div>
+                    <h3>Mídia Online</h3>
+                    <p>Banners, posts e stories para redes sociais e web.</p>
+                </a>
+
+                <a href="midia-offline-pdv.html" class="card" style="text-decoration: none;">
+                    <div class="card-icon">📄</div>
+                    <h3>Mídia Offline</h3>
+                    <p>Materiais impressos e PDV.</p>
+                </a>
+
+                <a href="video-audio.html" class="card" style="text-decoration: none;">
+                    <div class="card-icon">🎬</div>
+                    <h3>Vídeo e Áudio</h3>
+                    <p>Spots de rádio e vídeos institucionais.</p>
+                </a>
+
+                <a href="relacionamento.html" class="card" style="text-decoration: none;">
+                    <div class="card-icon">🤝</div>
+                    <h3>Relacionamento</h3>
+                    <p>E-mail marketing e comunicação direta.</p>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>Copyright ©2021-2026 <a href="https://rededamas.com.br" target="_blank">Rede Damas Educacional</a>. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

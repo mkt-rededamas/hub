@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unidades - Hub de Marketing | Rede Damas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo-area">
+                <div class="logo">Hub de Marketing</div>
+            </div>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="campanha-2027.html">Campanha 2027</a></li>
+                <li class="dropdown">
+                    <a href="materiais.html">Materiais ▾</a>
+                    <div class="dropdown-content">
+                        <a href="midia-online.html">📱 Mídia Online</a>
+                        <a href="relacionamento.html">🤝 Relacionamento</a>
+                        <a href="midia-offline-pdv.html">📄 Mídia Offline e PDV</a>
+                        <a href="video-audio.html">🎬 Vídeo e Áudio</a>
+                    </div>
+                </li>
+                <li><a href="unidades.html" class="active">Unidades</a></li>
+                <li><a href="duvidas-frequentes.html">Dúvidas Frequentes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Nossas Unidades</h1>
+            <p>A Rede Damas Educacional está presente em seis estados brasileiros.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="breadcrumb">
+            <a href="index.html">Início</a> / Unidades
+        </div>
+
+        <h2 class="section-title">Estados com Presença da Rede Damas</h2>
+
+        <div class="grid-3">
+            <div class="card">
+                <div class="card-icon">🏫</div>
+                <h3>Pernambuco</h3>
+                <p>Principal estado de atuação com múltiplas unidades em Recife e região metropolitana.</p>
+                <a href="#" class="link-arrow">Ver unidades →</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🏫</div>
+                <h3>Bahia</h3>
+                <p>Unidades estratégicas em Salvador e importantes cidades do interior.</p>
+                <a href="#" class="link-arrow">Ver unidades →</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🏫</div>
+                <h3>Alagoas</h3>
+                <p>Presença consolidada em Maceió e região.</p>
+                <a href="#" class="link-arrow">Ver unidades →</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🏫</div>
+                <h3>Sergipe</h3>
+                <p>Unidades em Aracaju oferecendo educação de qualidade.</p>
+                <a href="#" class="link-arrow">Ver unidades →</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🏫</div>
+                <h3>Paraíba</h3>
+                <p>Expansão recente com unidades em João Pessoa.</p>
+                <a href="#" class="link-arrow">Ver unidades →</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🏫</div>
+                <h3>Rio Grande do Norte</h3>
+                <p>Presença em Natal e região.</p>
+                <a href="#" class="link-arrow">Ver unidades →</a>
+            </div>
+        </div>
+
+        <div class="info-box" style="margin-top: 3rem;">
+            <h3>📍 Materiais Específicos por Unidade</h3>
+            <p>Cada unidade possui acesso aos materiais de marketing adaptados para sua região. Entre em contato com o marketing central para solicitar personalizações necessárias para sua localidade.</p>
+        </div>
+
+        <div style="margin-top: 3rem;">
+            <h2 class="section-title">Contato do Marketing Central</h2>
+            <div class="glass-card">
+                <p style="color: var(--text-gray); line-height: 1.8; margin-bottom: 1rem;">
+                    <strong>E-mail:</strong> marketing@rededamas.com.br<br>
+                    <strong>Telefone:</strong> (81) 3000-0000<br>
+                    <strong>WhatsApp:</strong> (81) 9 9000-0000
+                </p>
+                <p style="color: var(--text-light); font-size: 0.95rem;">
+                    Horário de atendimento: Segunda a sexta, das 8h às 18h
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>Copyright ©2021-2026 <a href="https://rededamas.com.br" target="_blank">Rede Damas Educacional</a>. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

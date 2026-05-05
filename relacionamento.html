@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relacionamento - Materiais | Hub de Marketing</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo-area">
+                <div class="logo">Hub de Marketing</div>
+            </div>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="campanha-2027.html">Campanha 2027</a></li>
+                <li class="dropdown">
+                    <a href="materiais.html" class="active">Materiais ▾</a>
+                    <div class="dropdown-content">
+                        <a href="midia-online.html">📱 Mídia Online</a>
+                        <a href="relacionamento.html" class="active">🤝 Relacionamento</a>
+                        <a href="midia-offline-pdv.html">📄 Mídia Offline e PDV</a>
+                        <a href="video-audio.html">🎬 Vídeo e Áudio</a>
+                    </div>
+                </li>
+                <li><a href="unidades.html">Unidades</a></li>
+                <li><a href="duvidas-frequentes.html">Dúvidas Frequentes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>🤝 Relacionamento</h1>
+            <p>Materiais para comunicação direta com pais, alunos e comunidade.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="breadcrumb">
+            <a href="index.html">Início</a> / <a href="materiais.html">Materiais</a> / Relacionamento
+        </div>
+
+        <h2 class="section-title">E-mail Marketing</h2>
+        
+        <ul class="file-list">
+            <li class="file-item">
+                <div class="file-icon">📧</div>
+                <div class="file-info">
+                    <h4>Template Newsletter Mensal</h4>
+                    <p>HTML • Responsivo • 120 KB</p>
+                </div>
+                <a href="#" class="btn">Download</a>
+            </li>
+            <li class="file-item">
+                <div class="file-icon">📧</div>
+                <div class="file-info">
+                    <h4>Template Comunicado Institucional</h4>
+                    <p>HTML • Responsivo • 95 KB</p>
+                </div>
+                <a href="#" class="btn">Download</a>
+            </li>
+            <li class="file-item">
+                <div class="file-icon">📧</div>
+                <div class="file-info">
+                    <h4>Template Convite para Eventos</h4>
+                    <p>HTML • Responsivo • 110 KB</p>
+                </div>
+                <a href="#" class="btn">Download</a>
+            </li>
+        </ul>
+
+        <h2 class="section-title" style="margin-top: 3rem;">Comunicados e Cartas</h2>
+
+        <div class="grid-2">
+            <div class="card">
+                <div class="card-icon">📝</div>
+                <h3>Modelos de Comunicados</h3>
+                <ul class="file-list" style="margin-top: 1.5rem;">
+                    <li class="file-item">
+                        <div class="file-info">
+                            <h4>Comunicado Oficial</h4>
+                            <p>DOCX • 45 KB</p>
+                        </div>
+                        <a href="#" class="btn-outline">Download</a>
+                    </li>
+                    <li class="file-item">
+                        <div class="file-info">
+                            <h4>Carta aos Pais</h4>
+                            <p>DOCX • 50 KB</p>
+                        </div>
+                        <a href="#" class="btn-outline">Download</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">📄</div>
+                <h3>Apresentações</h3>
+                <ul class="file-list" style="margin-top: 1.5rem;">
+                    <li class="file-item">
+                        <div class="file-info">
+                            <h4>Apresentação Institucional</h4>
+                            <p>PPTX • 12 MB</p>
+                        </div>
+                        <a href="#" class="btn-outline">Download</a>
+                    </li>
+                    <li class="file-item">
+                        <div class="file-info">
+                            <h4>Proposta Pedagógica</h4>
+                            <p>PPTX • 8.5 MB</p>
+                        </div>
+                        <a href="#" class="btn-outline">Download</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="info-box" style="margin-top: 3rem;">
+            <h3>📌 Importante</h3>
+            <p>Personalize os templates com as informações específicas da sua unidade antes de enviar. Mantenha sempre o tom institucional e a identidade visual da Rede Damas.</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>Copyright ©2021-2026 <a href="https://rededamas.com.br" target="_blank">Rede Damas Educacional</a>. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

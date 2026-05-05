@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mídia Online - Materiais | Hub de Marketing</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo-area">
+                <div class="logo">Hub de Marketing</div>
+            </div>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="campanha-2027.html">Campanha 2027</a></li>
+                <li class="dropdown">
+                    <a href="materiais.html" class="active">Materiais ▾</a>
+                    <div class="dropdown-content">
+                        <a href="midia-online.html" class="active">📱 Mídia Online</a>
+                        <a href="relacionamento.html">🤝 Relacionamento</a>
+                        <a href="midia-offline-pdv.html">📄 Mídia Offline e PDV</a>
+                        <a href="video-audio.html">🎬 Vídeo e Áudio</a>
+                    </div>
+                </li>
+                <li><a href="unidades.html">Unidades</a></li>
+                <li><a href="duvidas-frequentes.html">Dúvidas Frequentes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>📱 Mídia Online</h1>
+            <p>Materiais digitais para redes sociais, sites e campanhas online.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="breadcrumb">
+            <a href="index.html">Início</a> / <a href="materiais.html">Materiais</a> / Mídia Online
+        </div>
+
+        <h2 class="section-title">Banners e Artes para Web</h2>
+        
+        <ul class="file-list">
+            <li class="file-item">
+                <div class="file-icon">🖼️</div>
+                <div class="file-info">
+                    <h4>Banner Principal - Homepage</h4>
+                    <p>1920x1080px • PNG • 2.4 MB</p>
+                </div>
+                <a href="#" class="btn">Download</a>
+            </li>
+            <li class="file-item">
+                <div class="file-icon">🖼️</div>
+                <div class="file-info">
+                    <h4>Banner Lateral - Página Interna</h4>
+                    <p>300x600px • PNG • 890 KB</p>
+                </div>
+                <a href="#" class="btn">Download</a>
+            </li>
+            <li class="file-item">
+                <div class="file-icon">🖼️</div>
+                <div class="file-info">
+                    <h4>Banner Google Ads - Display</h4>
+                    <p>728x90px • PNG • 450 KB</p>
+                </div>
+                <a href="#" class="btn">Download</a>
+            </li>
+        </ul>
+
+        <h2 class="section-title" style="margin-top: 3rem;">Redes Sociais</h2>
+
+        <div class="grid-3">
+            <div class="card">
+                <div class="card-icon">📘</div>
+                <h3>Facebook</h3>
+                <ul class="file-list" style="margin-top: 1.5rem;">
+                    <li class="file-item">
+                        <div class="file-info">
+                            <h4>Post Feed</h4>
+                            <p>1200x1200px • PNG</p>
+                        </div>
+                        <a href="#" class="btn-outline">Download</a>
+                    </li>
+                    <li class="file-item">
+                        <div class="file-info">
+                            <h4>Capa Facebook</h4>
+                            <p>820x312px • PNG</p>
+                        </div>
+                        <a href="#" class="btn-outline">Download</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">📸</div>
+                <h3>Instagram</h3>
+                <ul class="file-list" style="margin-top: 1.5rem;">
+                    <li class="file-item">
+                        <div class="file-info">
+                            <h4>Post Feed</h4>
+                            <p>1080x1080px • PNG</p>
+                        </div>
+                        <a href="#" class="btn-outline">Download</a>
+                    </li>
+                    <li class="file-item">
+                        <div class="file-info">
+                            <h4>Stories</h4>
+                            <p>1080x1920px • PNG</p>
+                        </div>
+                        <a href="#" class="btn-outline">Download</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🔗</div>
+                <h3>LinkedIn</h3>
+                <ul class="file-list" style="margin-top: 1.5rem;">
+                    <li class="file-item">
+                        <div class="file-info">
+                            <h4>Post</h4>
+                            <p>1200x627px • PNG</p>
+                        </div>
+                        <a href="#" class="btn-outline">Download</a>
+                    </li>
+                    <li class="file-item">
+                        <div class="file-info">
+                            <h4>Capa LinkedIn</h4>
+                            <p>1584x396px • PNG</p>
+                        </div>
+                        <a href="#" class="btn-outline">Download</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="info-box" style="margin-top: 3rem;">
+            <h3>💡 Dica de Uso</h3>
+            <p>Todos os materiais foram otimizados para as especificações recomendadas de cada plataforma. Utilize os formatos corretos para garantir a melhor qualidade de exibição.</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>Copyright ©2021-2026 <a href="https://rededamas.com.br" target="_blank">Rede Damas Educacional</a>. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
